@@ -1,0 +1,19 @@
+routines:
+  - title: "Deep Work"
+    days: ["Mon","Tue","Wed","Thu","Fri"]
+    start: "07:00"
+    end: "09:00"
+    location: "Home Office"
+    note: "Phone off. Focus writing."
+
+  - title: "BTY Weekly Review"
+    weekday: "Sun"
+    time: "17:00"
+    durationMin: 45
+    note: "Score the week. Plan next week."
+
+  - title: "Evening Run"
+    days: ["Mon","Wed","Fri"]
+    start: "18:30"
+    end: "19:30"
+    note: "Zone 2. Easy pace."
